@@ -38,8 +38,8 @@ as described above.
 * **Netflix host access**: used to read and change the audio/subtitle
 selection in Netflix's own on-page menu.
 * **debugger permission**: used to send trusted mouse/keyboard input to the
-Netflix tab (for example, to reliably enter fullscreen after switching
-audio). This does not send or receive any data beyond input events; it is
+Netflix tab. It facilitates essential features such as simultaneously closing the audio menu 
+and entering fullscreen after an audio switch. This does not send or receive any data beyond input events; it is
 not used for network inspection or data collection.
 * **storage**: used only to store your own settings, as described above.
 
