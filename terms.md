@@ -20,7 +20,7 @@ under these Terms.
 
 ## Cancellations and refunds
 You can cancel your subscription at any time, and access continues until
-the end of the paid period. You may request a refund within 14 days of
+the end of the paid period. You may request a refund within 7 days of
 a payment.
 
 ## Limitations
